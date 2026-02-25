@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title> Mike Stephen Tedoso - Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Poppins", sans-serif;
+            background: linear-gradient(135deg, #4e73df, #1cc88a);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(20px);
+            border-radius: 25px;
+            padding: 50px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            color: #fff;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 6px solid #fff;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+            transition: 0.4s ease;
+            margin-bottom: 20px;
+        }
+
+        .profile-img:hover {
+            transform: scale(1.08);
+        }
+
+        h1 {
+            font-size: 2.5em;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            font-size: 1.1em;
+            margin-top: 8px;
+            opacity: 0.9;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            position: relative;
+        }
+
+        h2::after {
+            content: "";
+            width: 60px;
+            height: 3px;
+            background: #fff;
+            display: block;
+            margin-top: 8px;
+            border-radius: 5px;
+        }
+
+        p {
+            opacity: 0.95;
+        }
+
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill-tag {
+            background: rgba(255,255,255,0.2);
+            padding: 10px 18px;
+            border-radius: 20px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .skill-tag:hover {
+            background: #fff;
+            color: #4e73df;
+            transform: translateY(-5px);
+        }
+
+        .project-card {
+            background: rgba(255,255,255,0.2);
+            padding: 25px;
+            border-radius: 20px;
+            transition: 0.4s;
+        }
+
+        .project-card:hover {
+            background: #fff;
+            color: #333;
+            transform: translateY(-8px);
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            font-weight: 500;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 0.9em;
+            opacity: 0.8;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <!-- Picture is now front and centered -->
+            <img src="profile.jpg" alt=" Mike Stephen" class="profile-img">
+
+            <h1> Mike Stephen Tedoso</h1>
+            <p class="subtitle">Bachelor of Science in Information Technology - 3rd Year</p>
+        </header>
+
+        <section>
+            <h2>Career Objective</h2>
+            <p>
+                Seeking a position that will enable me to advance professionally and use my broad skill set to support your compony's mission and surpass team objectivies.
+            </p>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-tag">HTML</div>
+                <div class="skill-tag">CSS</div>
+                <div class="skill-tag">JavaScript</div>
+                <div class="skill-tag">Problem Solving</div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+            <div class="project-card">
+                <h3>Personal Portfolio Website</h3>
+            </div>
+        </section>
+
+        <section>
+            <h2>Contact Information</h2>
+            <div class="contact-info">
+                <div>Email: mikedsntgaf@gmail.com</div>
+                <div>Phone: 09483413946</div>
+                <div>FB:  Mike Stephen</div>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Mike Stephen | Portfolio</p>
+        </footer>
+    </div>
+
+</body>
+</html>
